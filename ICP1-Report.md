@@ -13,6 +13,10 @@
 
 ![task1](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/WebStorm.png)
 
+![task1](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/WebStorm.png)
+
+
+
 
 
 **Task 2:(Task2 html file) **
