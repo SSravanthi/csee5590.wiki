@@ -17,10 +17,23 @@
 
 _For displaying recent tabs in home page i used flex property._
 _For displaying notifications icon i used font-awesome library_
+**Source files for Task2:**  https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/Task2.html
+https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/style.css
+
+**(These are the recent tabs as images i have used for my task2)**
+https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Box.png
+https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Github.png
+https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Sheet.png
+https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/W3schools.png
+https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/WebStorm.png
+https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Youtube.png
+
 
 
 **Task 3 : (Task3 html file)**
 * Creating a tic tac toe using css properties
 * I created 3X3 table first and given css properties like bottom-right, bottom-left, bottom-top, bottpm-down to none.
+**Source code for Task3:** https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/Task3.html
+https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/Task3Style.css
 
 
