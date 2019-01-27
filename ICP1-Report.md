@@ -13,11 +13,11 @@
 
 ![task1](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/WebStorm.png)
 
-![task1](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/WebStorm.png)
+** Task 1: Souce Code  and Output Image**
 
+![task1](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Task1%20Code%20Image.png)
 
-
-
+![task1](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Task1%20Output%20Image.png)
 
 **Task 2:(Task2 html file) **
 * A source code is provided with index and style sheet, downloaded those files and opened in webstorm to work on.
@@ -30,6 +30,12 @@ _For displaying notifications icon i used font-awesome library_
 **Source files for Task2:**  https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/Task2.html
 
 https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/style.css
+
+** Task 2: Souce Code  and Output Image**
+
+![task2](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Task2%20Code%20Image.png)
+
+![task2](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Task2%20Output%20Image.png)
 
 **(These are the recent tabs as images i have used for my task2)**
 
@@ -55,5 +61,11 @@ https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/style.css
 **Source code for Task3:** https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/Task3.html
 
 https://github.com/SSravanthi/csee5590/blob/master/ICP1/Source/Task3Style.css
+
+** Task 3: Souce Code  and Output Image**
+
+![task3](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Task3%20Code%20Image.png)
+
+![task3](https://github.com/SSravanthi/csee5590/blob/master/ICP1/Doc/Task3%20Output%20Image.png)
 
 
