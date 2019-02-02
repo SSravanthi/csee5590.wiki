@@ -6,7 +6,7 @@
 
 ![Task 1](https://github.com/SSravanthi/csee5590/blob/master/ICP-2/Documentation/Task1%20RSP.png)
 
-![Task1 for ICP2](https://github.com/SSravanthi/csee5590/blob/master/ICP-2/Documentation/ICP2%20Task1.png)
+![Task1 for ICP2](https://github.com/SSravanthi/csee5590/blob/master/ICP-2/Documentation/ICP2%20Task2.png)
 
 ![Task 1 Prompt page](https://github.com/SSravanthi/csee5590/blob/master/ICP-2/Documentation/RSP%20Prompt.png)
 
@@ -17,7 +17,7 @@
 **Task 2: Responsive Web Design Page**
 ![Task 2](https://github.com/SSravanthi/csee5590/blob/master/ICP-2/Documentation/Task2%20RWD.png)
 
-![Task 2 for ICP2]( https://github.com/SSravanthi/csee5590/blob/master/ICP-2/Documentation/ICP2%20Task2.png)
+![Task 2 for ICP2]( https://github.com/SSravanthi/csee5590/blob/master/ICP-2/Documentation/ICP2%20Task1.png)
 
 ![Task 2 Output](https://github.com/SSravanthi/csee5590/blob/master/ICP-2/Documentation/RWD%20Output.png)
 
