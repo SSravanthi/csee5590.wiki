@@ -38,7 +38,7 @@ _**Output ScreenShots:**_
 
 ![Task1 output](https://github.com/SSravanthi/csee5590/blob/master/ICP3/Documentation/GitHubFinder%20Output3.png)
 
-![Task1 output](https://github.com/SSravanthi/csee5590/blob/master/ICP3/Documentation/GitHubFinder%20Output4.png)
+![Task1 output](https://github.com/SSravanthi/csee5590/blob/master/ICP3/Documentation/GitHub%20Finder%20Output%204.png)
 
 **_Task 2: Pick My Favorite Color._**
 
