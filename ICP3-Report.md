@@ -14,6 +14,7 @@
 _**Task 1 : GitHub User Finder.**_
 
 **Goal:** To Fetch the github users information and display on the page
+
 **Process :** 
 1. Initialized the XMLHttp Request and send a GET request. After the response was successfull, Used JSON to parse the response.given github api url.
 2. A function with user is called to fetch the details of user and appended with the div elements.
@@ -43,6 +44,7 @@ _**Output ScreenShots:**_
 **_Task 2: Pick My Favorite Color._**
 
 **Goal:** To Show the favorite colors list in the page
+
 **Process:**
 1. As page loads, set of given colors will be displayed.
 2. Once input is given the field and clicked on favorites button, it will get added to the list.
