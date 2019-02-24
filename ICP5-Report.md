@@ -29,7 +29,9 @@ Create an account with Yandex to generate API keys
 Refer the below screenshot and link - https://yandex.com/
 
 
-In this task, by using the yandex
+In this task, by using the yandex api we are translating the text from english to french
+
+
 
 Output Screenshot:
 
