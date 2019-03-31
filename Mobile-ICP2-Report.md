@@ -4,6 +4,10 @@ In this task we create an app icon and pizza toppings list, quantity of pizzas, 
 
 In our main layout, we created an inputtext, checkboxes for toppings, increment & decrement buttons to show the quantity. On click of order button to navigate to the email options and display the order summary details of the customer.
 
+**Video Link:**
+Part 1:  https://youtu.be/frn0gC4Dp_Q
+Part 2: https://youtu.be/Sj9EN9ssE50
+
 The below Screenshots shows the application functionalities:
 
 ![App Icon](https://github.com/SSravanthi/csee5590/blob/master/Mobile%20ICP2/Documentation/App%20Icon.png)
